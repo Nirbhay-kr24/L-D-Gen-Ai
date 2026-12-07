@@ -1,0 +1,17 @@
+{
+  "name": "02-interview-evaluator",
+  "version": "1.0.0",
+  "description": "Assignment 02 — AI Interview Feedback System using Express and LangChain",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0"
+  }
+}
