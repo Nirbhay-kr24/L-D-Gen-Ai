@@ -1,0 +1,19 @@
+{
+  "name": "05-smart-expense-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 05 — AI Smart Expense Assistant using LangChain createAgent and deterministic expense tools",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:expenses": "node scripts/testExpensesAndTools.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0",
+    "zod": "^3.24.2"
+  }
+}
