@@ -1,0 +1,19 @@
+{
+  "name": "10-memory-coding-tutor",
+  "version": "1.0.0",
+  "description": "Week 3 Assignment 01 — Memory-Enabled Coding Tutor using Map-keyed conversation history and LangChain ChatGoogle",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/memoryService.test.js",
+    "demo:stages": "node scripts/compareMemoryStages.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0"
+  }
+}
